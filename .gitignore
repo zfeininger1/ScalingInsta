@@ -1,0 +1,49 @@
+# .gitignore for Instagram Reel Generator
+
+# Generated content
+local_implementation/backgrounds/*.mp4
+local_implementation/backgrounds/*.mov
+local_implementation/backgrounds/*.avi
+local_implementation/backgrounds/*.mkv
+local_implementation/temp_audio/*.mp3
+local_implementation/temp_audio/*.wav
+local_implementation/output_reels/*.mp4
+
+# Keep directory structure
+!local_implementation/backgrounds/.gitkeep
+!local_implementation/temp_audio/.gitkeep
+!local_implementation/output_reels/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+client_secrets.json
+openai_api.txt
+client_secrets.json
+openai_api.txt
+add_openai_secret.sh

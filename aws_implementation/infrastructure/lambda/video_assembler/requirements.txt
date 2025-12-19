@@ -1,0 +1,10 @@
+moviepy==1.0.3
+Pillow==9.5.0
+whisper-timestamped==1.14.2
+openai-whisper==20231117
+numpy<2.0.0
+boto3
+imageio==2.31.1
+imageio-ffmpeg==0.4.8
+decorator==4.4.2
+tqdm

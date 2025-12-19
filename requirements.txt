@@ -1,0 +1,9 @@
+elevenlabs==0.2.27
+gtts==2.4.0  # Fallback option
+moviepy==1.0.3
+pillow==9.5.0
+requests==2.31.0
+aiofiles==23.2.1
+whisper-timestamped==1.14.2
+openai-whisper==20231117
+# edge-tts==6.1.9  # Optional - currently has 403 errors
